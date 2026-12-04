@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Volonteri Beogradskog maratona</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<header id="site-header"></header>
+<main>
+  <section class="hero">
+    <svg class="hero-route" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+      <path class="route-line" d="M-20,330 C140,120 300,420 470,230 S760,40 900,210 S1120,330 1240,120" pathLength="1"/>
+      <g class="route-marks">
+        <circle cx="60" cy="262" r="9"/><circle cx="470" cy="230" r="9"/><circle cx="900" cy="210" r="9"/><circle cx="1150" cy="232" r="14" class="finish"/>
+      </g>
+    </svg>
+    <div class="container">
+      <div>
+        <h1>Trkači trče 42 kilometra. Vi ih držite na nogama.</h1>
+        <p class="lead">Prijavite se kao volonter na Beogradskom maratonu, izaberite mesto i termin, a organizatori će vas rasporediti na smenu.</p>
+        <div class="btn-row">
+          <a class="btn btn-marker" href="prijava.html">Postani volonter</a>
+          <a class="btn btn-ghost" style="color:#fff;border-color:#fff" href="#poslovi">Pogledaj poslove</a>
+        </div>
+      </div>
+      <aside class="bib" aria-label="Primer volonterske kartice">
+        <div class="bib-role">Volonter</div>
+        <div class="bib-number">101</div>
+        <dl>
+          <dt>Mesto</dt><dd>Okrepna stanica</dd>
+          <dt>Smena</dt><dd>Nedelja, 07:30</dd>
+        </dl>
+        <p class="bib-note">Ovako izgleda vaša kartica u profilu.</p>
+      </aside>
+    </div>
+  </section>
+
+
+  <section class="strip" aria-label="Maraton u brojevima">
+    <div class="container">
+      <div><b>42,195</b><span>kilometara trase</span></div>
+      <div><b>5</b><span>mesta za volontiranje</span></div>
+      <div><b>2</b><span>dana događaja</span></div>
+      <div><b>1</b><span>prijava za sve</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="poslovi">
+    <div class="container">
+      <div class="section-head">
+        <h2>Gde možete da volontirate</h2>
+        <p class="lead">Svako mesto ima svoje zadatke. Na prijavi birate ono koje vam najviše odgovara.</p>
+      </div>
+      <div class="grid grid-auto" id="locations"></div>
+    </div>
+  </section>
+
+  <section class="section alt" id="kako">
+    <div class="container">
+      <div class="section-head"><h2>Kako se prijavljujete</h2></div>
+      <ol class="steps">
+        <li><strong>Popunite prijavu</strong>Upišite podatke, izaberite mesto, termine kada ste slobodni i iskustvo ako ga imate.</li>
+        <li><strong>Sačekajte raspored</strong>Organizatori vas raspoređuju na smenu prema mestu i terminu koje ste izabrali.</li>
+        <li><strong>Proverite profil</strong>U profilu vidite gde ste raspoređeni, kada treba da dođete i koji su vam zadaci.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+      <h2>Spremni da pomognete na trci?</h2>
+      <a class="btn" href="prijava.html">Postani volonter</a>
+    </div>
+  </section>
+</main>
+<footer id="site-footer"></footer>
+<script src="js/store.js"></script>
+<script src="js/layout.js"></script>
+<script>
+document.getElementById("locations").innerHTML = BM.LOCATIONS.map(l =>
+  `<article class="card loc-card"><h3>${BM.util.esc(l.name)}</h3><ul>${l.tasks.map(t => `<li>${BM.util.esc(t)}</li>`).join("")}</ul></article>`).join("");
+</script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Postani volonter – Volonteri Beogradskog maratona</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="prijava">
+<header id="site-header"></header>
+<div class="page-head"><div class="container"><h1>Postani volonter</h1><p>Popunite prijavu. Njome se ujedno pravi i vaš nalog.</p></div></div>
+<main class="main">
+  <div class="narrow">
+    <div id="msg" role="status" hidden></div>
+    <form id="apply-form" class="form-card" novalidate>
+      <div class="form-grid">
+        <div class="field" data-name="name">
+          <label for="name">Ime i prezime</label>
+          <input type="text" id="name" name="name" autocomplete="name">
+          <p class="error" role="alert"></p>
+        </div>
+        <div class="field" data-name="email">
+          <label for="email">E-adresa</label>
+          <input type="email" id="email" name="email" autocomplete="email">
+          <p class="error" role="alert"></p>
+        </div>
+        <div class="field full" data-name="password">
+          <label for="password">Lozinka</label>
+          <input type="password" id="password" name="password" autocomplete="new-password">
+          <p class="hint">Bar 8 karaktera, sa slovom i cifrom.</p>
+          <p class="error" role="alert"></p>
+        </div>
+        <div id="volunteer-fields" style="display:contents"></div>
+        <div class="field full" data-name="consent">
+          <label class="choice"><input type="checkbox" name="consent">Saglasan/na sam da organizatori koriste moje podatke za raspoređivanje na smene.</label>
+          <p class="error" role="alert"></p>
+        </div>
+      </div>
+      <p></p>
+      <div class="btn-row"><button class="btn" type="submit">Pošalji prijavu</button><a class="btn btn-ghost" href="login.html">Već imam nalog</a></div>
+    </form>
+  </div>
+</main>
+<footer id="site-footer"></footer>
+<script src="js/store.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/prijava.js"></script>
+</body>
+</html>
