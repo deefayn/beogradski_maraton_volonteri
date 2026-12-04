@@ -1,3 +1,4 @@
+# DA BISTE POGLEDALI SAJT KLIKNITE NA SAJT.HTML NE NA INDEX
 # Volonteri Beogradskog maratona
 
 Veb aplikacija za prijavu i raspoređivanje volontera na Beogradskom maratonu (HZS 9.0 – domaći zadatak).
