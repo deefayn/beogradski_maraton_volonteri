@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zaboravljena lozinka</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="skripta.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="pocetna.html">Početna</a></li>
+        <li><a href="prijava.html">Prijava</a></li>
+        <li><a href="registracija.html">Registracija</a></li>
+        <li><a href="profil.html">Profil volontera</a></li>
+        <li><a href="mapa-kalendar.html">Događaji</a></li>
+        <li><button type="button" id="odjava">Odjavi se</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Zaboravljena lozinka</h1>
+    <p>Unesite e-mail adresu naloga da biste dobili uputstvo za promenu lozinke.</p>
+
+    <div id="greske"></div>
+
+    <form id="zaboravljena-form" novalidate>
+      <div>
+        <label for="email">E-mail adresa</label>
+        <input type="email" id="email" name="email">
+      </div>
+
+      <div>
+        <button type="submit">Pošalji zahtev</button>
+      </div>
+    </form>
+
+    <p><a href="prijava.html">Nazad na prijavu</a></p>
+  </main>
+
+  <footer>
+    <p>&copy; Beogradski maraton</p>
+  </footer>
+
+</body>
+</html>

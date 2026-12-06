@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Događaji – Beogradski maraton</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="skripta.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <h1>Volontiranje – Beogradski maraton</h1>
+    <nav>
+      <ul>
+        <li><a href="pocetna.html">Početna</a></li>
+        <li><a href="prijava.html">Prijava</a></li>
+        <li><a href="registracija.html">Registracija</a></li>
+        <li><a href="profil.html">Profil volontera</a></li>
+        <li><a href="mapa-kalendar.html" aria-current="page">Događaji</a></li>
+        <li><button type="button" id="odjava">Odjavi se</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Događaji</h1>
+
+    <div id="greske"></div>
+
+    <section>
+      <h2>Aktivni događaji</h2>
+      <p>Kliknite na karticu događaja da biste otvorili mapu, vreme i vrstu volontiranja.</p>
+      <div id="dogadjaji-kartice" class="dogadjaji-mreza"></div>
+    </section>
+  </main>
+
+  <dialog id="dogadjaj-popup">
+    <h2 id="popup-naziv">Detalji događaja</h2>
+    <p><strong>Datum događaja:</strong> <span id="popup-datum"></span></p>
+    <p><strong>Vreme:</strong> <span id="popup-vreme"></span></p>
+    <p><strong>Vrsta volontiranja:</strong> <span id="popup-vrsta"></span></p>
+    <p><strong>Lokacija:</strong> <span id="popup-lokacija"></span></p>
+    <div id="popup-mapa"></div>
+    <p id="popup-napomena-gost">
+      Da biste se prijavili na događaj, potrebno je da imate nalog:
+      <a href="registracija.html">Registracija</a> ili <a href="prijava.html">Prijava</a>.
+    </p>
+    <div>
+      <button type="button" id="izaberi-dogadjaj">Registruj se za događaj</button>
+      <button type="button" id="zatvori-popup">Zatvori</button>
+    </div>
+  </dialog>
+
+  <footer>
+    <p>&copy; Beogradski maraton</p>
+  </footer>
+
+</body>
+</html>

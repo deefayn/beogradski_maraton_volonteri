@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prijava</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="skripta.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="pocetna.html">Početna</a></li>
+        <li><a href="prijava.html" aria-current="page">Prijava</a></li>
+        <li><a href="registracija.html">Registracija</a></li>
+        <li><a href="profil.html">Profil volontera</a></li>
+        <li><a href="mapa-kalendar.html">Događaji</a></li>
+        <li><button type="button" id="odjava">Odjavi se</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Prijava</h1>
+    <p>Unesite svoje podatke da biste pristupili profilu volontera.</p>
+
+    <div id="greske"></div>
+
+    <form id="login-form" novalidate>
+      <div>
+        <label for="email">E-mail adresa</label>
+        <input type="email" id="email" name="email">
+      </div>
+
+      <div>
+        <label for="lozinka">Lozinka</label>
+        <input type="password" id="lozinka" name="lozinka">
+      </div>
+
+      <div>
+        <label>
+          <input type="checkbox" name="zapamti">
+          Zapamti me
+        </label>
+      </div>
+
+      <div>
+        <button type="submit">Prijavi se</button>
+      </div>
+    </form>
+
+    <p><a href="zaboravljena-lozinka.html">Zaboravili ste lozinku?</a></p>
+    <p>Nemate nalog? <a href="registracija.html">Registrujte se</a></p>
+  </main>
+
+  <footer>
+    <p>&copy; Beogradski maraton</p>
+  </footer>
+
+</body>
+</html>

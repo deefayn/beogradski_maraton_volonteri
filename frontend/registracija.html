@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prijava za volontere</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="skripta.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="pocetna.html">Početna</a></li>
+        <li><a href="prijava.html">Prijava</a></li>
+        <li><a href="registracija.html" aria-current="page">Registracija</a></li>
+        <li><a href="profil.html">Profil volontera</a></li>
+        <li><a href="mapa-kalendar.html">Događaji</a></li>
+        <li><button type="button" id="odjava">Odjavi se</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Prijava za volontere</h1>
+    <p>Popunite podatke ispod da biste se prijavili za volontiranje na Beogradskom maratonu.</p>
+
+    <div id="greske"></div>
+
+    <form id="prijava-form" novalidate>
+      <div>
+        <label for="ime">Ime i prezime</label>
+        <input type="text" id="ime" name="ime">
+      </div>
+
+      <div>
+        <label for="email">E-mail adresa</label>
+        <input type="email" id="email" name="email">
+      </div>
+
+      <div>
+        <label for="telefon">Broj telefona</label>
+        <input type="tel" id="telefon" name="telefon">
+      </div>
+
+      <div>
+        <label for="lozinka">Lozinka</label>
+        <input type="password" id="lozinka" name="lozinka">
+      </div>
+
+      <div>
+        <label for="lozinka2">Ponovite lozinku</label>
+        <input type="password" id="lozinka2" name="lozinka2">
+      </div>
+
+      <fieldset>
+        <legend>Prethodno iskustvo u volontiranju</legend>
+        <label>
+          <input type="radio" name="iskustvo" value="nema">
+          Nemam iskustva
+        </label>
+        <label>
+          <input type="radio" name="iskustvo" value="malo">
+          Volontirao/la sam nekoliko puta
+        </label>
+        <label>
+          <input type="radio" name="iskustvo" value="mnogo">
+          Imam dosta iskustva
+        </label>
+      </fieldset>
+
+      <div>
+        <label for="napomena">Dodatno o iskustvu (opciono)</label>
+        <textarea id="napomena" name="napomena" rows="4"></textarea>
+      </div>
+
+      <div>
+        <label>
+          <input type="checkbox" name="saglasnost">
+          Saglasan/na sam sa obradom podataka za raspoređivanje na smene.
+        </label>
+      </div>
+
+      <div>
+        <button type="submit">Pošalji prijavu</button>
+      </div>
+    </form>
+
+    <p>Već imate nalog? <a href="prijava.html">Prijavi se</a></p>
+  </main>
+
+  <footer>
+    <p>&copy; Beogradski maraton</p>
+  </footer>
+
+</body>
+</html>

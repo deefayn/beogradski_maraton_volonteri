@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil volontera</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="skripta.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="pocetna.html">Početna</a></li>
+        <li><a href="prijava.html">Prijava</a></li>
+        <li><a href="registracija.html">Registracija</a></li>
+        <li><a href="profil.html" aria-current="page">Profil volontera</a></li>
+        <li><a href="mapa-kalendar.html">Događaji</a></li>
+        <li><button type="button" id="odjava">Odjavi se</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Profil volontera</h1>
+
+    <div id="greske"></div>
+
+    <section>
+      <h2>Podaci volontera</h2>
+      <p>Status prijave: <span>Prijavljen/a</span></p>
+
+      <div>
+        <label for="profil-ime">Ime i prezime</label>
+        <input type="text" id="profil-ime" name="profil-ime">
+      </div>
+
+      <div>
+        <label for="profil-email">E-mail adresa</label>
+        <input type="email" id="profil-email" name="profil-email">
+      </div>
+
+      <div>
+        <label for="profil-telefon">Broj telefona</label>
+        <input type="tel" id="profil-telefon" name="profil-telefon">
+      </div>
+
+      <div>
+        <label for="profil-lokacija">Lokacija</label>
+        <select id="profil-lokacija" name="profil-lokacija">
+          <option value="">Izaberite lokaciju</option>
+          <option value="okrepa">Okrepna stanica</option>
+          <option value="garderoba">Garderoba</option>
+          <option value="cilj">Cilj</option>
+          <option value="expo">Expo</option>
+          <option value="start">Start</option>
+        </select>
+      </div>
+
+      <div>
+        <button type="button" id="sacuvaj-profil">Sačuvaj izmene</button>
+        <button type="button" id="obrisi-profil">Obriši nalog</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Raspored i dolazak</h2>
+      <p>Lokacija: <span id="raspored-lokacija">-</span></p>
+      <p>Datum i vreme dolaska: <span id="raspored-vreme">-</span></p>
+    </section>
+
+    <section>
+      <h2>Moji događaji</h2>
+      <ul id="moji-dogadjaji-lista">
+        <li>Još niste izabrali nijedan događaj.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Uputstva i obaveštenja</h2>
+      <ul>
+        <li>Dođite najmanje 30 minuta pre početka smene.</li>
+        <li>Obavezno nosite volontersku majicu i akreditaciju.</li>
+        <li>Pratite uputstva koordinatora na lokaciji.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; Beogradski maraton</p>
+  </footer>
+
+</body>
+</html>
