@@ -1,0 +1,40 @@
+BEOGRADSKI MARATON - SAJT ZA VOLONTERE
+
+STRUKTURA
+  baza.sql      SQL skripta za bazu (SQL Server)
+  backend/      server.js (Node.js + Express), package.json
+  frontend/     HTML stranice, style.css, skripta.js
+
+POKRETANJE
+1. Baza: otvori baza.sql u VS Code-u, poveži se na server (MS SQL: Connect)
+   i izvrši ceo fajl (Ctrl+Shift+E). Ako baza već postoji, ovaj korak preskoči.
+
+2. Backend: u terminalu
+     cd backend
+     npm install
+     node server.js
+   Treba da ispiše: Server radi na http://localhost:3000
+
+3. Sajt: u pregledaču otvori http://localhost:3000
+   (ne otvaraj HTML fajlove duplim klikom, sajt se otvara preko servera)
+
+PODEŠAVANJE BAZE (backend/server.js, na vrhu)
+  NACIN = "windows"  koristi Windows nalog (podrazumevano)
+  Ako piše da ODBC driver nije pronađen, promeni ODBC_DRIVER u
+  "ODBC Driver 18 for SQL Server".
+  Ako windows način ne radi, stavi NACIN = "sql" i upiši SQL_KORISNIK i
+  SQL_LOZINKA (potrebno je uključiti SQL Server Browser i TCP/IP).
+
+GOOGLE MAPS
+1. Idi na console.cloud.google.com, napravi projekat.
+2. Uključi "Maps JavaScript API" (APIs & Services -> Library).
+3. Napravi API ključ (Credentials -> Create credentials -> API key).
+   Google traži da se uključi plaćanje (billing), ali ima besplatni mesečni kredit.
+4. Ključ upiši u frontend/skripta.js, prva linija:
+     var GOOGLE_KLJUC = "OVDE_UBACI_SVOJ_KLJUC";
+5. Preporuka: ograniči ključ na http://localhost:3000/* (Application restrictions).
+Dok ključ nije upisan, mapa se prikazuje preko OpenStreetMap-a.
+
+GITHUB
+  .gitignore već izbacuje node_modules. Ključ za Google nemoj javno da objaviš
+  ako ga ne ograničiš.
