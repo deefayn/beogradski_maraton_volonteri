@@ -9,7 +9,7 @@ Sajtu se pristupa preko ovog linka (početna stranica):
 
 
 O PROJEKTU
-Veb aplikacija za volontere Beogradskog maratona. Volonter može da napravi
+VolonX je veb-aplikacija za volontere Beogradskog maratona. Volonter može da napravi
 nalog, prijavi se, pregleda događaje na kojima je potrebna pomoć, vidi ih na
 mapi i prijavi se na događaje kao volonter.
 
